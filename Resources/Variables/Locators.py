@@ -64,3 +64,4 @@ COMPARE_BUTTONS = "//button[contains(@onclick,'compare.add')]"
 
 # Wishlist
 WISHLIST_BUTTONS = "//button[contains(@onclick,'wishlist.add')]"
+
